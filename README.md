@@ -247,6 +247,7 @@ This repository is automatically updated using LeetHub after each accepted submi
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3635-earliest-finish-time-for-land-and-water-rides-ii/) | Medium |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -328,6 +329,7 @@ This repository is automatically updated using LeetHub after each accepted submi
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
+| [3983-subsequence-after-one-replacement](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
