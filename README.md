@@ -171,6 +171,7 @@ This repository is automatically updated using LeetHub after each accepted submi
 | [3731-find-missing-elements](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3731-find-missing-elements/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
 | [3838-weighted-word-mapping](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
@@ -376,6 +377,7 @@ This repository is automatically updated using LeetHub after each accepted submi
 | [3693-climbing-stairs-ii](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3699-number-of-zigzag-arrays-i](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3699-number-of-zigzag-arrays-i/) | Hard |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3700-number-of-zigzag-arrays-ii/) | Hard |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3753-total-waviness-of-numbers-in-range-ii/) | Hard |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
