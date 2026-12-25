@@ -398,6 +398,7 @@ This repository is automatically updated using LeetHub after each accepted submi
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0486-predict-the-winner](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/0486-predict-the-winner/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0877-stone-game](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/0877-stone-game/) | Medium |
 | [1140-stone-game-ii](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/1140-stone-game-ii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/1201-ugly-number-iii/) | Medium |
@@ -446,6 +447,7 @@ This repository is automatically updated using LeetHub after each accepted submi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0231-power-of-two](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/0231-power-of-two/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
@@ -505,6 +507,7 @@ This repository is automatically updated using LeetHub after each accepted submi
 | [0102-binary-tree-level-order-traversal](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0322-coin-change](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/0322-coin-change/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0733-flood-fill](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/0733-flood-fill/) | Easy |
 | [0787-cheapest-flights-within-k-stops](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -638,6 +641,7 @@ This repository is automatically updated using LeetHub after each accepted submi
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0733-flood-fill](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/0733-flood-fill/) | Easy |
 | [0787-cheapest-flights-within-k-stops](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
