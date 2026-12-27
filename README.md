@@ -334,6 +334,7 @@ This repository is automatically updated using LeetHub after each accepted submi
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
+| [3894-traffic-signal-color](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -445,6 +446,7 @@ This repository is automatically updated using LeetHub after each accepted submi
 | [3871-count-commas-in-range-ii](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -551,6 +553,7 @@ This repository is automatically updated using LeetHub after each accepted submi
 | [3838-weighted-word-mapping](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3894-traffic-signal-color](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
