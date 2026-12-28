@@ -184,6 +184,7 @@ This repository is automatically updated using LeetHub after each accepted submi
 | [3903-smallest-stable-index-i](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -645,6 +646,7 @@ This repository is automatically updated using LeetHub after each accepted submi
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3903-smallest-stable-index-i/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/YadavSandeep19/Leetcode-solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
